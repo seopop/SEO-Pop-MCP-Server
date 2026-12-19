@@ -5,8 +5,8 @@ description: "Use when the user asks about a website's SEO or AI search presence
 
 # seopop
 
-seopop gives you 45 SEO tools. 43 only read data; `rank_project_create` and `rank_project_refresh` manage rank
-tracking projects inside the user's own seopop account. None of them changes a website, a Google account, a Business
+seopop gives you 45 SEO tools. `audit_site`, `geo_grid` and `gbp_audit` save their result in the user's seopop account,
+`rank_project_create` and `rank_project_refresh` manage rank tracking projects there, and the rest only read data. None of them changes a website, a Google account, a Business
 Profile or Search Console. In clients that show seopop's results view, score cards, tables, charts and the Geo-Grid map appear
 under the tool call: explain what the numbers mean and what to do next instead of repeating them.
 

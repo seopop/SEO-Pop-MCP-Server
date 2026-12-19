@@ -33,7 +33,7 @@ Try: "Audit example.com and tell me what to fix first", "Where do I rank on Goog
 The seopop web panel keeps your audit history, re-audits your verified sites every week and emails you when the score drops, and creates white-label client reports on the Agency plan. There is a 7-day free trial. Paid plans add more sites, up to unlimited, plus more lookups and tracked keywords. seopop never changes your website.
 
 - **Endpoint:** `https://seopop.io/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
-- **Read-only:** no tool changes a website, a Google account or a Business Profile
+- **Changes nothing outside seopop:** no tool changes a website, a Google account or a Business Profile
 - **Visual results:** score cards, tables, charts and an interactive Geo-Grid map inside the chat (MCP Apps)
 - **One site or many:** audit and compare as many sites as your plan allows, from one chat
 - **7-day free trial:** no credit card; paid plans raise the limits
@@ -100,7 +100,7 @@ Any client that supports remote MCP servers over Streamable HTTP with OAuth can 
 
 ## Tools
 
-All 45 tools are read-only.
+No tool changes a website, a Google account or a Business Profile. `audit_site`, `geo_grid` and `gbp_audit` save their result in your seopop account so you can open it again, `rank_project_create` and `rank_project_refresh` manage rank tracking projects there, and every other tool only reads data.
 
 ### Technical SEO audit
 
@@ -240,7 +240,7 @@ Yes. Sign-in happens once when you connect, and the 7-day free trial needs no cr
 Keyword, SERP, ranking and backlink tools work for most countries and languages Google serves. Local tools work worldwide; give a place as "City, Country" or coordinates.
 
 **Can the assistant change my website or Business Profile?**
-No. Every seopop tool is read-only.
+No. No seopop tool changes a website or a Business Profile. A few tools save results (audits, Geo-Grid runs, rank tracking projects) in your own seopop account.
 
 **Who makes seopop?**
 seopop is built by [Opus Growth](https://opus-growth.com). Questions and bug reports: [info@seopop.io](mailto:info@seopop.io) or a GitHub issue in this repository.

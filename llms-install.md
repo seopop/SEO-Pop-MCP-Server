@@ -43,4 +43,4 @@ claude mcp add --transport http seo-pop https://seopop.io/mcp
 
 ## Check that it works
 
-After sign-in, the server lists 45 read-only tools (for example `audit_site`, `keyword_ideas`, `backlinks_summary`, `geo_grid`). Ask: "Audit example.com and tell me what to fix first."
+After sign-in, the server lists 45 tools (for example `audit_site`, `keyword_ideas`, `backlinks_summary`, `geo_grid`). Ask: "Audit example.com and tell me what to fix first."
