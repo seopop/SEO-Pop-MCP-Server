@@ -21,7 +21,7 @@ Add this to `cline_mcp_settings.json`:
 }
 ```
 
-Then click **Authenticate** next to the server in Cline's MCP Servers view and finish the sign-in in the browser.
+Set `type` to `streamableHttp` explicitly (without it Cline falls back to the legacy SSE transport). When Cline first connects it starts the OAuth sign-in in the browser; if it does not, use the server's authenticate / authorize OAuth action in Cline's MCP Servers view.
 
 ## Other clients
 
