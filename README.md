@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo.svg" width="72" height="72" alt="seopop logo"></p>
+<p align="center"><img src="assets/logo-512.png" width="96" height="96" alt="seopop logo"></p>
 
 <h1 align="center">seopop MCP Server: SEO and AI search for one site or many</h1>
 
