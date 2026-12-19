@@ -37,6 +37,9 @@ The seopop web panel keeps your audit history, re-audits your verified sites eve
 - **Visual results:** score cards, tables, charts and an interactive Geo-Grid map inside the chat (MCP Apps)
 - **One site or many:** audit and compare as many sites as your plan allows, from one chat
 - **7-day free trial:** no credit card; paid plans raise the limits
+- **Listed in:** the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.seopop) as `io.github.seopop/seo-pop` and on [Glama](https://glama.ai/mcp/connectors/io.github.seopop/seo-pop)
+
+[![seopop MCP connector](https://glama.ai/mcp/connectors/io.github.seopop/seo-pop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.seopop/seo-pop)
 
 ## Contents
 
