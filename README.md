@@ -67,6 +67,10 @@ The seopop web panel keeps your audit history, re-audits your verified sites eve
 
 ### Claude (claude.ai, desktop and mobile)
 
+seopop is listed in Claude's connector directory: **[Add to Claude](https://claude.ai/plugins/id/plugin_01AdWWoCDrEFz1n3nEhakw9y)**. Open the listing, click **Connect** and sign in to seopop with a one-time email code.
+
+To add it by hand instead:
+
 1. Open **Settings → Connectors → Add custom connector**.
 2. Name it **seopop** and paste `https://seopop.io/mcp`.
 3. Click **Connect** and sign in to seopop with a one-time email code.
