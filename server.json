@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.seopop/seo-pop",
-  "title": "seopop",
+  "title": "seopop: SEO Audit & Rank Tracking",
   "description": "SEO and AI search: site audits, keywords, backlinks, rank tracking, AI mentions, Maps rank grids.",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "websiteUrl": "https://seopop.io/mcp/",
   "repository": {
     "url": "https://github.com/seopop/SEO-Pop-MCP-Server",

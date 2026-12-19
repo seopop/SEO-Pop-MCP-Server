@@ -1,6 +1,7 @@
 {
   "name": "seo-pop",
-  "version": "1.0.0",
+  "displayName": "seopop: SEO Audit & Rank Tracking",
+  "version": "1.0.1",
   "description": "SEO and AI search for one site or many: site audits, keywords, backlinks, competitors, rank tracking, content briefs, ChatGPT, Gemini and Perplexity mentions, Business Profile and Maps rank grids.",
   "author": {
     "name": "Opus Growth",
