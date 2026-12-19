@@ -1,6 +1,6 @@
 ---
 name: seo-pop
-description: Use when the user asks about a website's SEO or AI search presence: site audits, keywords, backlinks, competitors, Google rankings, content briefs, brand mentions in ChatGPT, Gemini, Perplexity and Google AI Overviews, Google Business Profile, Google Maps rank grids (Geo-Grid) or their own Google Search Console data. Explains which SEO Pop tool answers which question, how to chain them and how to read the results.
+description: "Use when the user asks about a website's SEO or AI search presence: site audits, keywords, backlinks, competitors, Google rankings, content briefs, brand mentions in ChatGPT, Gemini, Perplexity and Google AI Overviews, Google Business Profile, Google Maps rank grids (Geo-Grid) or their own Google Search Console data. Explains which SEO Pop tool answers which question, how to chain them and how to read the results."
 ---
 
 # SEO Pop
