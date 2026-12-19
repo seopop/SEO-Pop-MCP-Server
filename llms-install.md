@@ -1,10 +1,10 @@
-# Installing the SEO Pop MCP server (for AI agents)
+# Installing the seopop MCP server (for AI agents)
 
-SEO Pop is a **remote** MCP server. There is nothing to clone, build or run locally.
+seopop is a **remote** MCP server. There is nothing to clone, build or run locally.
 
 - Endpoint: `https://seopop.io/mcp`
 - Transport: Streamable HTTP
-- Authentication: OAuth 2.1 with dynamic client registration. The client opens a browser window; the user signs in to SEO Pop with a one-time email code. No API key or environment variable is needed.
+- Authentication: OAuth 2.1 with dynamic client registration. The client opens a browser window; the user signs in to seopop with a one-time email code. No API key or environment variable is needed.
 
 ## Cline
 

@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/logo.svg" width="72" height="72" alt="SEO Pop logo"></p>
+<p align="center"><img src="assets/logo.svg" width="72" height="72" alt="seopop logo"></p>
 
-<h1 align="center">SEO Pop MCP Server: SEO and AI search for one site or many</h1>
+<h1 align="center">seopop MCP Server: SEO and AI search for one site or many</h1>
 
 <p align="center"><b>SEO and AI search for one site or many: site audits, keywords, backlinks, competitors, rank tracking, content briefs, ChatGPT, Gemini and Perplexity mentions, Business Profile and Maps rank grids.</b></p>
 
@@ -12,7 +12,7 @@
 <a href="mailto:info@seopop.io">Support</a>
 </p>
 
-SEO Pop brings a full SEO toolkit into Claude: technical audits, keyword and backlink data, competitor research, rank checks, content briefs, AI search visibility and local SEO, for one site or many.
+seopop brings a full SEO toolkit into Claude: technical audits, keyword and backlink data, competitor research, rank checks, content briefs, AI search visibility and local SEO, for one site or many.
 
 Site audits: crawls your site and checks indexing, content, links, schema, security, mobile and Core Web Vitals, then puts the most important issues first so you know what to fix.
 
@@ -30,7 +30,7 @@ Local SEO: Google Business Profile audit against nearby competitors, review anal
 
 Try: "Audit example.com and tell me what to fix first", "Where do I rank on Google Maps for 'plumber' across my city?", "Does ChatGPT recommend my brand?"
 
-The SEO Pop web panel keeps your audit history, re-audits your verified sites every week and emails you when the score drops, and creates white-label client reports on the Agency plan. There is a 7-day free trial. Paid plans add more sites, up to unlimited, plus more lookups and tracked keywords. SEO Pop never changes your website.
+The seopop web panel keeps your audit history, re-audits your verified sites every week and emails you when the score drops, and creates white-label client reports on the Agency plan. There is a 7-day free trial. Paid plans add more sites, up to unlimited, plus more lookups and tracked keywords. seopop never changes your website.
 
 - **Endpoint:** `https://seopop.io/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
 - **Read-only:** no tool changes a website, a Google account or a Business Profile
@@ -65,8 +65,8 @@ The SEO Pop web panel keeps your audit history, re-audits your verified sites ev
 ### Claude (claude.ai, desktop and mobile)
 
 1. Open **Settings → Connectors → Add custom connector**.
-2. Name it **SEO Pop** and paste `https://seopop.io/mcp`.
-3. Click **Connect** and sign in to SEO Pop with a one-time email code.
+2. Name it **seopop** and paste `https://seopop.io/mcp`.
+3. Click **Connect** and sign in to seopop with a one-time email code.
 
 ### Claude Code
 
@@ -77,7 +77,7 @@ Add this repository as a plugin marketplace and install the plugin:
 /plugin install seo-pop@seo-pop
 ```
 
-The plugin registers the SEO Pop MCP server (`.mcp.json`) and a skill that tells Claude which tool answers which SEO question.
+The plugin registers the seopop MCP server (`.mcp.json`) and a skill that tells Claude which tool answers which SEO question.
 
 ### ChatGPT
 
@@ -177,7 +177,7 @@ All 45 tools are read-only.
 
 ### Google Search Console (your own sites)
 
-Connect once at [seopop.io/account/google/connect](https://seopop.io/account/google/connect) with the Google account that owns the site. SEO Pop asks only for read-only Search Console access.
+Connect once at [seopop.io/account/google/connect](https://seopop.io/account/google/connect) with the Google account that owns the site. seopop asks only for read-only Search Console access.
 
 | Tool | What it returns |
 |---|---|
@@ -188,7 +188,7 @@ Connect once at [seopop.io/account/google/connect](https://seopop.io/account/goo
 
 ## Ready-made prompts
 
-SEO Pop also publishes ten prompt templates (MCP prompts). In Claude they appear in the **+** menu under SEO Pop; each asks for a few values, such as a URL or a keyword, and runs the right tools.
+seopop also publishes ten prompt templates (MCP prompts). In Claude they appear in the **+** menu under seopop; each asks for a few values, such as a URL or a keyword, and runs the right tools.
 
 | Prompt | Asks for | What you get |
 |---|---|---|
@@ -219,9 +219,9 @@ The free trial limits apply for the 7 days after sign-up; then a paid plan keeps
 
 ## Security and privacy
 
-- Sign-in uses OAuth 2.1 with PKCE; the assistant never sees your password. You can disconnect at any time in your client or in the SEO Pop panel.
-- Search Console access is read-only (`webmasters.readonly`); the refresh token is stored encrypted and can be removed at any time in the SEO Pop panel or in your Google account.
-- The other tools only read public web data and licensed SEO data. SEO Pop does not scrape Google, Apple, Yandex or Yelp; search, keyword and backlink data come from licensed data providers, local business data from open datasets (Overture Maps, Foursquare OS Places, OpenStreetMap).
+- Sign-in uses OAuth 2.1 with PKCE; the assistant never sees your password. You can disconnect at any time in your client or in the seopop panel.
+- Search Console access is read-only (`webmasters.readonly`); the refresh token is stored encrypted and can be removed at any time in the seopop panel or in your Google account.
+- The other tools only read public web data and licensed SEO data. seopop does not scrape Google, Apple, Yandex or Yelp; search, keyword and backlink data come from licensed data providers, local business data from open datasets (Overture Maps, Foursquare OS Places, OpenStreetMap).
 - Text from web pages, reviews and search results is passed to the assistant as data, marked as untrusted.
 - Privacy policy: [seopop.io/privacy](https://seopop.io/privacy/) · Terms: [seopop.io/terms](https://seopop.io/terms/)
 
@@ -230,18 +230,18 @@ The free trial limits apply for the 7 days after sign-up; then a paid plan keeps
 **What is a Geo-Grid?**
 A Geo-Grid checks where a business ranks on Google Maps for one search phrase from every point of a grid laid over its area (3×3 up to 15×15). The map shows each point's rank, so you can see where you win and where competitors take the searches.
 
-**Do I need an SEO Pop account?**
+**Do I need an seopop account?**
 Yes. Sign-in happens once when you connect, and the 7-day free trial needs no credit card.
 
 **Which countries are supported?**
 Keyword, SERP, ranking and backlink tools work for most countries and languages Google serves. Local tools work worldwide; give a place as "City, Country" or coordinates.
 
 **Can the assistant change my website or Business Profile?**
-No. Every SEO Pop tool is read-only.
+No. Every seopop tool is read-only.
 
-**Who makes SEO Pop?**
-SEO Pop is built by [Opus Growth](https://opus-growth.com). Questions and bug reports: [info@seopop.io](mailto:info@seopop.io) or a GitHub issue in this repository.
+**Who makes seopop?**
+seopop is built by [Opus Growth](https://opus-growth.com). Questions and bug reports: [info@seopop.io](mailto:info@seopop.io) or a GitHub issue in this repository.
 
 ## License
 
-The plugin files in this repository are released under the [MIT License](LICENSE). The SEO Pop service is subject to its [terms](https://seopop.io/terms/).
+The plugin files in this repository are released under the [MIT License](LICENSE). The seopop service is subject to its [terms](https://seopop.io/terms/).
