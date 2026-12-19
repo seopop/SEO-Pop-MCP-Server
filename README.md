@@ -230,7 +230,7 @@ The free trial limits apply for the 7 days after sign-up; then a paid plan keeps
 **What is a Geo-Grid?**
 A Geo-Grid checks where a business ranks on Google Maps for one search phrase from every point of a grid laid over its area (3×3 up to 15×15). The map shows each point's rank, so you can see where you win and where competitors take the searches.
 
-**Do I need an seopop account?**
+**Do I need a seopop account?**
 Yes. Sign-in happens once when you connect, and the 7-day free trial needs no credit card.
 
 **Which countries are supported?**
