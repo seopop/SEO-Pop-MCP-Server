@@ -1,0 +1,33 @@
+{
+  "name": "seo-pop",
+  "owner": {
+    "name": "Opus Growth",
+    "email": "info@seopop.io"
+  },
+  "metadata": {
+    "description": "SEO Pop for Claude. SEO and AI search for one site or many: site audits, keywords, backlinks, competitors, rank tracking, content briefs, ChatGPT, Gemini and Perplexity mentions, Business Profile and Maps rank grids."
+  },
+  "plugins": [
+    {
+      "name": "seo-pop",
+      "source": "./",
+      "description": "SEO and AI search for one site or many: site audits, keywords, backlinks, competitors, rank tracking, content briefs, ChatGPT, Gemini and Perplexity mentions, Business Profile and Maps rank grids.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Opus Growth",
+        "email": "info@seopop.io"
+      },
+      "homepage": "https://seopop.io/mcp/",
+      "license": "MIT",
+      "category": "marketing",
+      "keywords": [
+        "seo",
+        "ai-search",
+        "rank-tracking",
+        "backlinks",
+        "keyword-research",
+        "local-seo"
+      ]
+    }
+  ]
+}

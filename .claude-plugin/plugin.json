@@ -1,0 +1,30 @@
+{
+  "name": "seo-pop",
+  "version": "1.0.0",
+  "description": "SEO and AI search for one site or many: site audits, keywords, backlinks, competitors, rank tracking, content briefs, ChatGPT, Gemini and Perplexity mentions, Business Profile and Maps rank grids.",
+  "author": {
+    "name": "Opus Growth",
+    "email": "info@seopop.io",
+    "url": "https://seopop.io"
+  },
+  "homepage": "https://seopop.io/mcp/",
+  "repository": "https://github.com/seopop/SEO-Pop-MCP-Server",
+  "license": "MIT",
+  "keywords": [
+    "seo",
+    "ai-search",
+    "seo-audit",
+    "keyword-research",
+    "backlinks",
+    "competitor-analysis",
+    "rank-tracking",
+    "content-brief",
+    "ai-visibility",
+    "chatgpt",
+    "gemini",
+    "perplexity",
+    "google-business-profile",
+    "local-seo",
+    "geo-grid"
+  ]
+}

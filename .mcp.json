@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "seo-pop": {
+      "type": "http",
+      "url": "https://seopop.io/mcp"
+    }
+  }
+}
