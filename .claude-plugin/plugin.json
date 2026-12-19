@@ -8,6 +8,7 @@
     "url": "https://seopop.io"
   },
   "homepage": "https://seopop.io/mcp/",
+  "privacyPolicyUrl": "https://seopop.io/privacy/",
   "repository": "https://github.com/seopop/SEO-Pop-MCP-Server",
   "license": "MIT",
   "keywords": [
