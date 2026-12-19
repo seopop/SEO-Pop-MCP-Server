@@ -30,13 +30,13 @@ Local SEO: Google Business Profile audit against nearby competitors, review anal
 
 Try: "Audit example.com and tell me what to fix first", "Where do I rank on Google Maps for 'plumber' across my city?", "Does ChatGPT recommend my brand?"
 
-The SEO Pop web panel keeps your audit history, re-audits your verified sites every week and emails you when the score drops, and creates white-label client reports on the Agency plan. There is a free plan. Paid plans add more sites, up to unlimited, plus more lookups and tracked keywords. SEO Pop never changes your website.
+The SEO Pop web panel keeps your audit history, re-audits your verified sites every week and emails you when the score drops, and creates white-label client reports on the Agency plan. There is a 7-day free trial. Paid plans add more sites, up to unlimited, plus more lookups and tracked keywords. SEO Pop never changes your website.
 
 - **Endpoint:** `https://seopop.io/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
 - **Read-only:** no tool changes a website, a Google account or a Business Profile
 - **Visual results:** score cards, tables, charts and an interactive Geo-Grid map inside the chat (MCP Apps)
 - **One site or many:** audit and compare as many sites as your plan allows, from one chat
-- **Free plan:** no credit card; paid plans raise the limits
+- **7-day free trial:** no credit card; paid plans raise the limits
 
 ## Contents
 
@@ -205,9 +205,9 @@ SEO Pop also publishes ten prompt templates (MCP prompts). In Claude they appear
 
 ## Plans and limits
 
-| | Free | Starter | Pro | Agency | Enterprise |
+| | Free trial (7 days) | Starter | Pro | Agency | Enterprise |
 |---|---|---|---|---|---|
-| Price per month | $0 | $29 | $79 | $199 | $499 |
+| Price per month | $0 for 7 days | $29 | $79 | $199 | $499 |
 | Pages per audit | 100 | 1,000 | 5,000 | 20,000 | 50,000 |
 | Audits per day | 3 | 20 | 60 | 300 | Unlimited |
 | Keyword, backlink and SERP lookups per month | 15 | 500 | 2,500 | 6,000 | 20,000 |
@@ -215,7 +215,7 @@ SEO Pop also publishes ten prompt templates (MCP prompts). In Claude they appear
 | AI visibility prompts per month | 3 | 50 | 250 | 600 | 2,000 |
 | Business Profile audits per month | 2 | 30 | 150 | 750 | 3,000 |
 
-Yearly billing costs ten months' price. Current prices and limits: [seopop.io/pricing](https://seopop.io/pricing/).
+The free trial limits apply for the 7 days after sign-up; then a paid plan keeps the tools running, and saved results stay in your account. When a limit is reached, the tools answer with the plans link instead of an error. Yearly billing costs ten months' price. Current prices and limits: [seopop.io/pricing](https://seopop.io/pricing/).
 
 ## Security and privacy
 
@@ -231,7 +231,7 @@ Yearly billing costs ten months' price. Current prices and limits: [seopop.io/pr
 A Geo-Grid checks where a business ranks on Google Maps for one search phrase from every point of a grid laid over its area (3×3 up to 15×15). The map shows each point's rank, so you can see where you win and where competitors take the searches.
 
 **Do I need an SEO Pop account?**
-Yes. Sign-in happens once when you connect, and the free plan needs no credit card.
+Yes. Sign-in happens once when you connect, and the 7-day free trial needs no credit card.
 
 **Which countries are supported?**
 Keyword, SERP, ranking and backlink tools work for most countries and languages Google serves. Local tools work worldwide; give a place as "City, Country" or coordinates.
