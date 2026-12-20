@@ -3,7 +3,7 @@
   "name": "io.github.seopop/seo-pop",
   "title": "seopop: SEO Audit & Rank Tracking",
   "description": "SEO and AI search: site audits, keywords, backlinks, rank tracking, AI mentions, Maps rank grids.",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "websiteUrl": "https://seopop.io/mcp/",
   "repository": {
     "url": "https://github.com/seopop/SEO-Pop-MCP-Server",
@@ -11,6 +11,13 @@
     "id": "1503322969"
   },
   "icons": [
+    {
+      "src": "https://seopop.io/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    },
     {
       "src": "https://raw.githubusercontent.com/seopop/SEO-Pop-MCP-Server/main/assets/logo-512.png",
       "mimeType": "image/png",
