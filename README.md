@@ -35,7 +35,7 @@ Audits, map grids and most other results are saved in your SEOPop account togeth
 
 ## Plans
 
-SEOPop needs a paid plan, from $29 a month. Every plan includes this server, pull requests and rank tracking. You can cancel at any time. [Plans and limits](#plans-and-limits)
+SEOPop needs a paid plan, from $39 a month. Every plan includes this server, pull requests and rank tracking. You can cancel at any time. [Plans and limits](#plans-and-limits)
 
 ## Contents
 
@@ -229,7 +229,7 @@ SEOPop also publishes eleven prompt templates (MCP prompts). In Claude they appe
 
 | | Starter | Pro | Agency | Enterprise |
 |---|---|---|---|---|
-| Price per month | $29 | $79 | $199 | $499 |
+| Price per month | $39 | $99 | $249 | $599 |
 | Pages per audit | 1,000 | 5,000 | 20,000 | 50,000 |
 | Audits per day | 20 | 60 | 300 | Unlimited |
 | Data lookups per month (keywords, rankings, backlinks, local, reviews) | 500 | 2,500 | 6,000 | 20,000 |
@@ -255,7 +255,7 @@ Saved results stay in your account if you cancel. When a limit is reached, or th
 A Geo-Grid checks where a business ranks on Google Maps for one search phrase from every point of a grid laid over its area (3×3 up to 15×15). The map shows each point's rank, so you can see where you win and where competitors take the searches.
 
 **Do I need a SEOPop account?**
-Yes, with a plan. Sign-in happens once when you connect; plans start at $29 a month and are bought in the SEOPop panel.
+Yes, with a plan. Sign-in happens once when you connect; plans start at $39 a month and are bought in the SEOPop panel.
 
 **Which countries are supported?**
 Keyword, SERP, ranking and backlink tools work for most countries and languages Google serves. Local tools work worldwide; give a place as "City, Country" or coordinates.
