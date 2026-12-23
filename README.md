@@ -33,9 +33,9 @@ No tool edits your live website, Google account or Business Profile, sends messa
 
 Audits, map grids and most other results are saved in your SEOPop account together with your inputs. Search Console results aren't added to that history. Prepared code changes are stored encrypted for up to 7 days. Every tool result is also held for up to 24 hours so it can be delivered. The websites and brand names you check for AI visibility are kept in your account.
 
-## Free trial
+## Plans
 
-7 days, no credit card, with usage limits. Pull requests and rank tracking projects need a paid plan.
+SEOPop needs a paid plan, from $29 a month. Every plan includes this server, pull requests and rank tracking. You can cancel at any time. [Plans and limits](#plans-and-limits)
 
 ## Contents
 
@@ -227,18 +227,18 @@ SEOPop also publishes eleven prompt templates (MCP prompts). In Claude they appe
 
 ## Plans and limits
 
-| | Free trial (7 days) | Starter | Pro | Agency | Enterprise |
-|---|---|---|---|---|---|
-| Price per month | $0 for 7 days | $29 | $79 | $199 | $499 |
-| Pages per audit | 100 | 1,000 | 5,000 | 20,000 | 50,000 |
-| Audits per day | 3 | 20 | 60 | 300 | Unlimited |
-| Data lookups per month (keywords, rankings, backlinks, local, reviews) | 15 | 500 | 2,500 | 6,000 | 20,000 |
-| Geo-Grids per month (largest grid) | 2 (5×5) | 30 (7×7) | 150 (9×9) | 250 (13×13) | 600 (15×15) |
-| Own brands in AI visibility | 1 | 1 | 5 | 30 | 100 |
-| AI visibility checks per month | 3 | 50 | 250 | 600 | 2,000 |
-| Business Profile audits per month | 2 | 30 | 150 | 750 | 3,000 |
+| | Starter | Pro | Agency | Enterprise |
+|---|---|---|---|---|
+| Price per month | $29 | $79 | $199 | $499 |
+| Pages per audit | 1,000 | 5,000 | 20,000 | 50,000 |
+| Audits per day | 20 | 60 | 300 | Unlimited |
+| Data lookups per month (keywords, rankings, backlinks, local, reviews) | 500 | 2,500 | 6,000 | 20,000 |
+| Geo-Grids per month (largest grid) | 30 (7×7) | 150 (9×9) | 250 (13×13) | 600 (15×15) |
+| Own brands in AI visibility | 1 | 5 | 30 | 100 |
+| AI visibility checks per month | 50 | 250 | 600 | 2,000 |
+| Business Profile audits per month | 30 | 150 | 750 | 3,000 |
 
-The free trial runs for 7 days after sign-up, once per person; then a paid plan keeps the tools running, and saved results stay in your account. When a limit is reached, the tools answer with the plans link instead of an error. Yearly billing costs ten months' price. Current prices and limits: [seopop.io/pricing](https://seopop.io/pricing/).
+Saved results stay in your account if you cancel. When a limit is reached, or the account has no plan yet, the tools answer with the plans link instead of an error. Yearly billing costs ten months' price. Current prices and limits: [seopop.io/pricing](https://seopop.io/pricing/).
 
 ## Security and privacy
 
@@ -255,7 +255,7 @@ The free trial runs for 7 days after sign-up, once per person; then a paid plan 
 A Geo-Grid checks where a business ranks on Google Maps for one search phrase from every point of a grid laid over its area (3×3 up to 15×15). The map shows each point's rank, so you can see where you win and where competitors take the searches.
 
 **Do I need a SEOPop account?**
-Yes. Sign-in happens once when you connect, and the 7-day free trial needs no credit card.
+Yes, with a plan. Sign-in happens once when you connect; plans start at $29 a month and are bought in the SEOPop panel.
 
 **Which countries are supported?**
 Keyword, SERP, ranking and backlink tools work for most countries and languages Google serves. Local tools work worldwide; give a place as "City, Country" or coordinates.

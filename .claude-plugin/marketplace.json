@@ -13,7 +13,7 @@
       "displayName": "SEOPop: SEO Audit, Keyword Research & Rank Tracker",
       "source": "./",
       "description": "SEO tools: website audits, keyword research and gaps, rank tracking, backlinks and competitor analysis. Covers technical SEO, Core Web Vitals, organic traffic, local SEO with Google Business Profile, reviews, directory listings and Google Maps rankings on a grid, Google Search Console, content briefs, and your own brand's AI visibility in AI search (GEO, AEO) against competitors: ChatGPT, Gemini, Perplexity, AI Overviews. Can open GitHub pull requests with fixes; you review and merge them.",
-      "version": "1.0.8",
+      "version": "1.0.9",
       "author": {
         "name": "Opus Growth",
         "email": "info@seopop.io"
