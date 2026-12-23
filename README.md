@@ -1,45 +1,41 @@
 <p align="center"><img src="assets/logo-512.png" width="96" height="96" alt="SEOPop logo"></p>
 
-<h1 align="center">SEOPop MCP Server: SEO and AI search for one site or many</h1>
+# SEOPop MCP server: SEO audit, keyword research and rank tracking
 
-<p align="center"><b>SEO and AI search for one site or many: site audits, keywords, backlinks, competitors, rank tracking, content briefs, ChatGPT, Gemini and Perplexity mentions, Business Profile and Maps rank grids.</b></p>
+[Website](https://seopop.io) · [Setup](https://seopop.io/mcp/) · [Pricing](https://seopop.io/pricing/) · [Privacy](https://seopop.io/privacy/) · [Support](mailto:info@seopop.io)
 
-<p align="center">
-<a href="https://seopop.io">Website</a> ·
-<a href="https://seopop.io/mcp/">Connector setup</a> ·
-<a href="https://seopop.io/pricing/">Pricing</a> ·
-<a href="https://seopop.io/privacy/">Privacy</a> ·
-<a href="mailto:info@seopop.io">Support</a>
-</p>
+Check and improve your website's SEO by asking in plain words. SEOPop returns scores, tables, charts and maps, and tells you what to fix first.
 
-SEOPop brings a full SEO toolkit into Claude: technical audits, keyword and backlink data, competitor research, rank checks, content briefs, AI search visibility and local SEO, for one site or many.
+- **Website audit:** broken links, titles, indexing, structured data, mobile, security and Core Web Vitals.
+- **Keyword research:** search volume, difficulty, ideas, competitor gaps and content briefs.
+- **Rankings and traffic:** Google positions by country or city, and estimated organic traffic of any site.
+- **Backlinks:** who links to you, broken links, spammy links and link building targets.
+- **Local SEO:** Google Business Profile audits, reviews and Google Maps rankings across an area.
+- **Google Search Console:** your clicks, queries and index status, read-only.
+- **AI visibility:** how often ChatGPT, Claude, Gemini and Perplexity mention your own brand, with competitors you name shown only for comparison.
 
-Site audits: crawls your site and checks indexing, content, links, schema, security, mobile and Core Web Vitals, then puts the most important issues first so you know what to fix.
+## Try asking
 
-Keywords: search volume, difficulty, CPC, intent and trends, keyword ideas and question keywords, and a keyword gap against up to 3 competitors.
+- "Audit example.com and tell me what to fix first."
+- "Find keyword ideas for 'running shoes' in the US with volume and difficulty."
+- "Where does example.com rank on Google for 'trail shoes' in the US?"
+- "Audit my Google Business Profile and show where I rank on Google Maps for 'plumber'."
+- "Which of my Search Console queries get many impressions but few clicks?"
+- "Does ChatGPT mention my brand when people ask for running shoes?"
 
-Backlinks: referring domains, anchor texts, new and lost links, broken backlinks to win back, toxic links for a disavow list, and a link gap list for outreach.
+## What it can change
 
-Competitors and rankings: organic competitors, top pages, ranking keywords, estimated traffic, paid keywords, live Google positions for up to 50 keywords by country or city, and rank tracking reports with share of voice.
+Connecting GitHub is optional. In repositories you choose, SEOPop can read code, create a branch, open a pull request with a fix, close it and delete the branch it made. To undo a merged fix, it opens another pull request. It never merges and never writes to a branch it didn't create: you review and merge.
 
-Content: data-based briefs with the outlines of the ranking pages, the questions people ask and the subtopics to cover.
+No tool edits your live website, Google account or Business Profile, sends messages for you, makes payments or changes anyone's access.
 
-AI search: asks ChatGPT, Claude, Gemini and Perplexity real buyer questions and reports how often your brand is mentioned and cited and which competitors appear instead. Also shows mentions in Google AI Overviews and AI Mode.
+## What it stores
 
-Local SEO: Google Business Profile audit against nearby competitors, review analysis, Google Maps geo-grid rank maps from 3×3 to 15×15, NAP consistency and directory citations.
+Audits, map grids and most other results are saved in your SEOPop account together with your inputs. Search Console results aren't added to that history. Prepared code changes are stored encrypted for up to 7 days. Every tool result is also held for up to 24 hours so it can be delivered. The websites and brand names you check for AI visibility are kept in your account.
 
-Try: "Audit example.com and tell me what to fix first", "Where do I rank on Google Maps for 'plumber' across my city?", "Does ChatGPT recommend my brand?"
+## Free trial
 
-The SEOPop web panel keeps your audit history, re-audits your verified sites every week and emails you when the score drops, and creates white-label client reports on the Agency plan. There is a 7-day free trial. Paid plans add more sites, up to unlimited, plus more lookups and tracked keywords. SEOPop never changes your website.
-
-- **Endpoint:** `https://seopop.io/mcp` (Streamable HTTP, OAuth 2.1 sign-in)
-- **Changes nothing outside SEOPop:** no tool changes a website, a Google account or a Business Profile
-- **Visual results:** score cards, tables, charts and an interactive Geo-Grid map inside the chat (MCP Apps)
-- **One site or many:** audit and compare as many sites as your plan allows, from one chat
-- **7-day free trial:** no credit card; paid plans raise the limits
-- **Listed in:** the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.seopop) as `io.github.seopop/seo-pop` and on [Glama](https://glama.ai/mcp/connectors/io.github.seopop/seo-pop)
-
-[![SEOPop MCP connector](https://glama.ai/mcp/connectors/io.github.seopop/seo-pop/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.seopop/seo-pop)
+7 days, no credit card, with usage limits. Pull requests and rank tracking projects need a paid plan.
 
 ## Contents
 
@@ -105,95 +101,111 @@ Any client that supports remote MCP servers over Streamable HTTP with OAuth can 
 
 ## Tools
 
-No tool changes a website, a Google account or a Business Profile. `audit_site`, `geo_grid` and `gbp_audit` save their result in your SEOPop account so you can open it again, and every other tool only reads data. Rank tracking projects are created and changed in the [SEOPop panel](https://seopop.io/app/#/rank); `rank_projects` and `rank_project` read them.
+Audits, map grids and most other results are saved in your SEOPop account so you can open them again. `github_fix_open` and `github_fix_undo` write to a GitHub repository you connected (see [Fixes as pull requests](#fixes-as-pull-requests)). The other tools change nothing outside your SEOPop account. No tool changes a live website, a Google account or a Business Profile. Rank tracking projects are created and changed in the [SEOPop panel](https://seopop.io/app/#/rank); `rank_projects` and `rank_project` read them.
 
 ### Technical SEO audit
 
 | Tool | What it returns |
 |---|---|
-| **Audit a website** `audit_site` | Run a full technical SEO audit of a website (crawl, indexing, content, links, schema, security, Core Web Vitals). |
-| **Audit summary** `get_audit` | Get the summary and top findings of an audit by its id. |
-| **Fix recipes** `get_fixes` | What to change for each finding: the page, the current value, the new value and example code for Next.js, React, HTML, PHP or WordPress. |
-| **Audit findings** `get_findings` | List all findings of an audit, optionally for one category (indexing, content, links, speed, mobile, schema, security, international, social, local). |
-| **Audited page details** `get_page` | Get what the crawler saw on one page of an audited site: status, title, description, canonical, robots, headings, word count, schema types, links, load time. |
+| **Audit a website** `audit_site` | Runs a technical SEO audit of a website and shows what is wrong with it: crawls its pages and finds problems such as broken links, missing or duplicate titles, noindex, redirects, sitemap and robots.txt errors, blocked AI crawlers, security issues and slow pages (Core Web Vitals). |
+| **Open an existing audit** `get_audit` | Opens the results of the last SEO audit of a site, or of an audit by its scan_id: score, category scores, page counts and the top 25 findings. |
+| **How to fix audit findings** `get_fixes` | Explains how to fix the issues an audit found in the website's own code: for each finding the pages to edit, the current and new value (or the rule for writing it) and example code for Next.js, React, HTML, PHP or WordPress. |
+| **All findings of an audit** `get_findings` | Lists all issues a finished audit found, or those of one category such as speed, links or indexing, with severity, evidence, affected pages and the fix. |
+| **Audit details of one page** `get_page` | Shows what the crawler saw on one page of an audited site: status code, title, meta description, canonical, robots, headings, word count, structured data types, links and response time. |
 
 ### Keyword research and content
 
 | Tool | What it returns |
 |---|---|
-| **Keyword ideas** `keyword_ideas` | Keyword ideas for a seed keyword in one country: suggestions that contain the seed, related searches and broader ideas, each with monthly volume, difficulty (0-100), CPC, intent and SERP features. |
-| **Keyword metrics** `keyword_metrics` | Search volume, difficulty, CPC, competition, intent, 12-month trend and SERP features for up to 200 keywords in one country. |
-| **Keyword gap** `keyword_gap` | Keyword gap between a domain and up to 3 competitors : missing (all competitors rank, you don't), untapped (at least one competitor ranks, you don't), weak (you rank below all of them), strong (you rank above all of them) and shared keywords, with volume, difficulty and positions. |
-| **Content brief** `content_brief` | Data-based content brief for a keyword: search volume, difficulty and intent, SERP features, questions people ask, the pages that rank with their word counts and heading outlines, and subtopic keywords to cover. |
-| **Google search results** `serp` | Live Google results for a keyword in one country (desktop or mobile): organic positions with domains, SERP features, whether an AI Overview appears and which sources it cites, People Also Ask questions, featured snippet and ads. |
-| **Search trends** `trends` | Google Trends interest over time (0-100) for up to 5 keywords in one country or worldwide, with average, latest value, peak period and change over the period. |
+| **Keyword research and ideas** `keyword_ideas` | Finds new keywords around a topic for keyword research: phrases that contain it, related searches, questions people ask and easier keywords, each with monthly search volume, difficulty (0-100), CPC and intent in one country. |
+| **Search volume and difficulty** `keyword_metrics` | Shows how many people search for a keyword each month, with difficulty, CPC, competition, search intent and the 12-month trend, for a list of up to 200 keywords in one country. |
+| **Keyword gap with competitors** `keyword_gap` | Finds keywords that competitors rank for in Google and you do not, and shared keywords where you rank below or above them, with search volume, difficulty and every position. |
+| **Content brief for a keyword** `content_brief` | Collects what a writer needs for a page on one keyword: search volume, difficulty, intent, the questions people ask, subtopic keywords, the pages that rank now, and word counts and headings of up to three of them. |
+| **Google results for a keyword** `serp` | Shows the live Google results page (SERP) for one keyword in a country or city, on desktop or mobile: the ranking pages, ads, featured snippet, People Also Ask questions, local pack, and whether an AI Overview appears and whom it cites. |
+| **Google Trends interest** `trends` | Shows how interest in up to 5 search terms changes over time in Google Trends, from the last 30 days to 5 years, in one country or worldwide. |
 
 ### Domain and competitor analysis
 
 | Tool | What it returns |
 |---|---|
-| **Domain overview** `domain_overview` | Organic search overview of any domain in one country: ranking keywords, estimated monthly traffic and its ad value, top-3/top-10 counts, position distribution, keywords won and lost, paid search footprint, 12-month traffic history, plus domain rank and referring domains. |
-| **Ranking keywords** `ranked_keywords` | Keywords a domain ranks for in Google in one country, with position, ranking URL, search volume, difficulty, intent and estimated traffic. |
-| **Top pages by traffic** `top_pages` | Pages of a domain that get the most estimated organic traffic in one country, with keywords per page and how many rank in the top 3 and top 10. |
-| **Organic competitors** `competitors` | Organic search competitors of a domain in one country: sites ranking for the same keywords, with keywords in common, their total keywords and traffic, and average position on the shared keywords. |
-| **Paid search keywords** `paid_keywords` | Google Ads footprint of a domain in one country: paid keywords, estimated monthly ad spend, ad copy and the landing pages used. |
-| **Technology stack** `technologies` | Technologies a website uses (CMS, analytics, ads, CDN, ecommerce, chat...), grouped by category, plus public contact details found on the site. |
-| **Domain age and WHOIS** `whois` | Domain registration facts: creation date and age, expiry date, registrar and status, plus link counts. |
+| **Website traffic and rankings overview** `domain_overview` | Estimates how much Google traffic any website gets in one country and how it ranks: number of keywords, monthly organic visits and their ad value, top 3 and top 10 counts, new and lost keywords, 12-month trend, domain rank (0-100, an authority score) and referring domains. |
+| **Keywords a website ranks for** `ranked_keywords` | Lists the keywords any website already ranks for in Google in one country, with position, ranking page, search volume, difficulty, intent and estimated traffic. |
+| **Pages with the most search traffic** `top_pages` | Shows which pages of any website get the most visitors from Google in one country, with estimated traffic, number of ranking keywords and how many are in the top 3 and top 10. Use it to find a competitor's strongest content. |
+| **Organic search competitors** `competitors` | Finds who a website's competitors are in Google's organic results in one country, by the number of keywords both rank for, with each site's total keywords, estimated traffic and average position. |
+| **Competitor Google Ads keywords** `paid_keywords` | Shows which keywords a website advertises on in Google Ads in one country, with ad headline, ad position, landing page, CPC and an estimate of clicks and monthly spend. |
+| **What a website is built with** `technologies` | Shows what a website is built with: CMS, shop system, analytics, ad and chat tools, CDN and frameworks, plus contact details and social profiles published on the site. |
+| **Domain age and registration** `whois` | Shows when a domain was registered, how old it is, when it expires, its registrar and status, from the official registry. |
 
 ### Backlinks
 
 | Tool | What it returns |
 |---|---|
-| **Backlink profile** `backlinks_summary` | Backlink profile of a domain or page: domain rank (0-100), backlinks, referring domains, dofollow share, spam score, broken links, new and lost backlinks and referring domains in the last 30 days, top countries and link types. |
-| **Backlinks** `backlinks` | Individual backlinks to a target: linking page, anchor text, target page, dofollow, authority, spam score and dates. |
-| **Referring domains** `referring_domains` | Domains linking to a target, with their authority, number of links, dofollow status, spam score and first seen date. |
-| **Backlink anchor texts** `anchors` | Anchor texts used in links to a target, with how many domains use each, nofollow share and spam score. |
-| **New and lost backlinks** `new_lost_backlinks` | New and lost backlinks and referring domains over time for a domain (daily, weekly or monthly), with totals. |
-| **Backlink gap** `backlink_gap` | Link gap: domains that link to your competitors but not to you (outreach list), with authority, spam score and how many competitors each links to. |
-| **Broken backlinks** `broken_backlinks` | Backlinks that point to broken pages (404/5xx) on a domain, grouped by the page to fix, with how many domains link to each. |
-| **Spammy backlinks** `toxic_backlinks` | Spam review of a domain's backlink profile: linking domains with a high spam score (default 50+), sorted worst first, with how many links each sends. |
-| **Spam score** `spam_score` | Spam score (0-100) of up to 100 domains at once, e.g. |
-| **Most linked pages** `top_linked_pages` | Pages of a domain with the most backlinks and referring domains (best by links). |
+| **Backlink profile summary** `backlinks_summary` | Shows how many backlinks and referring domains a website or page has and how strong its link profile is: domain rank (0-100, an authority score), dofollow share, spam score, broken links, top countries and link types. |
+| **List of backlinks** `backlinks` | Lists the individual links pointing to a domain or page: linking page, anchor text, target page, dofollow, authority, spam score and first seen date. |
+| **Websites that link to a site** `referring_domains` | Lists the websites that link to a domain or page, one row per website, with authority, number of links, dofollow, spam score and first seen date. |
+| **Backlink anchor texts** `anchors` | Shows which anchor texts (the clickable words) other sites use when they link to a domain or page, with linking domains, share, dofollow share and spam score for each. |
+| **New and lost backlinks over time** `new_lost_backlinks` | Shows how a domain's backlinks changed over time: links and linking domains gained and lost per day, week or month, for the last 7 to 730 days, with totals. |
+| **Backlink gap with competitors** `backlink_gap` | Finds websites that link to your competitors but not to you, as targets for link building and outreach. |
+| **Backlinks to broken pages** `broken_backlinks` | Finds links from other websites that lead to missing or failing pages (404 or 5xx) on a domain, grouped by the page to restore or redirect, with the number of linking domains. |
+| **Spammy backlinks and disavow list** `toxic_backlinks` | Finds spammy websites that link to a domain, worst first, with spam score and number of links, and a disavow list in Google's format for those scoring 60 or more. |
+| **Spam score of domains** `spam_score` | Checks how spammy up to 100 domains look, with a score from 0 to 100 and a verdict (low, review, high). |
+| **Pages with the most backlinks** `top_linked_pages` | Shows which pages of a website have the most backlinks and linking domains, with status code and page rank. |
 
 ### Rank tracking
 
 | Tool | What it returns |
 |---|---|
-| **Rank check** `rank_check` | Live Google positions of a domain for up to 50 keywords in one country or city, on desktop or mobile (checks the top 100). |
-| **Rank tracking projects** `rank_projects` | List your rank tracking projects with their latest visibility and average position. |
-| **Rank tracking project** `rank_project` | Rank tracking report of one project: positions, changes, best positions, visibility, average position, share of voice against competitors and history over the last days. |
+| **Check Google rankings now** `rank_check` | Checks where a website ranks in Google for up to 50 given keywords, in one country or city, on desktop or mobile, down to position 100. Shows position, ranking page and who is first. |
+| **List rank tracking projects** `rank_projects` | Lists the user's rank tracking projects with domain, location, number of keywords, latest visibility, average position and last check, and how much of the plan's tracking limit is used. |
+| **Rank tracking report** `rank_project` | Shows how the tracked Google rankings of the user's own project changed over time: positions, gains and losses, best position, visibility, average position and share of voice against the chosen competitors. |
 
-### AI search visibility (ChatGPT, Gemini, Perplexity)
+### AI visibility of your own brand (ChatGPT, Gemini, Perplexity)
+
+These reports follow your own brand and website. Your plan sets how many own brands you can follow.
 
 | Tool | What it returns |
 |---|---|
-| **AI visibility** `ai_visibility` | Does a brand show up in AI assistants? Asks ChatGPT, Claude, Gemini and Perplexity real buyer questions (yours, or built from the domain's top keywords) and reports how often the brand is mentioned and cited, which competitors are named, and which sources the assistants cite. |
-| **AI mentions** `ai_mentions` | How often a domain or brand is mentioned in Google AI Overviews/AI Mode and ChatGPT answers, from an index of AI answers (mentions and the AI search volume of the questions where it appears). |
-| **Google AI Overview** `ai_overview` | Google AI Overview for a keyword: whether one appears, its text, the sources it cites, and whether a given domain is cited or mentioned. |
+| **Does AI recommend your brand?** `ai_visibility` | Checks whether ChatGPT, Claude, Gemini and Perplexity mention or recommend your own brand when buyers ask them for advice (AI visibility, also called LLM visibility, GEO or AEO). Competitors you name are counted only for comparison. |
+| **Your brand in AI answers (index)** `ai_mentions` | Counts how often your own brand or website is mentioned in Google AI Overviews, AI Mode and ChatGPT answers, from an index of stored AI answers, with the estimated monthly searches of the questions behind them. |
+| **AI Overview check for a keyword** `ai_overview` | Checks whether Google shows an AI Overview for one keyword, which sources it cites and whether your own domain is among them. |
 
 ### Local SEO, Google Business Profile and Maps rank grids
 
 | Tool | What it returns |
 |---|---|
-| **Geo-Grid local rank map** `geo_grid` | Geo-grid local rank tracking: checks where a business ranks on Google Maps for a search phrase at every point of an N×N grid around it (3, 5, 7, 9, 11, 13 or 15 per side), like customers searching from different streets. |
-| **Find a local business** `business_lookup` | Find a local business by name, website or phone number near a place. |
-| **Local competitors** `local_competitors` | List businesses of the same category near a point from our open business database (free), nearest first. |
-| **Business Profile audit** `gbp_audit` | Audit a Google Business Profile against the top local competitors: categories, description, hours, photos, website, phone, attributes, claim status, rating, review count, review velocity, reply rate, posting frequency and unanswered questions. |
-| **Google reviews analysis** `gbp_reviews` | Analyse the Google reviews of a business: rating distribution, reply rate and reply speed, new reviews per month, recurring positive and negative themes, and recent low-star reviews that still need a reply. |
-| **Business Profile posts** `gbp_posts` | List the recent Google Business Profile posts (updates, offers, events) of a business and how often it posts. |
-| **NAP consistency check** `nap_check` | Check that the business name, address and phone (NAP) on the website match the Google Business Profile and the open business databases. |
-| **Local citations** `local_citations` | Check where a business is listed: the main online directories for its country (found through Google) and the open map datasets behind many apps (Overture Maps with its Meta, Microsoft and Foursquare sources, OpenStreetMap). |
+| **Google Maps rank grid (Geo-Grid)** `geo_grid` | Shows where a business ranks on Google Maps for a search phrase at many points around it, as a map grid (local rank tracking). |
+| **Find a local business** `business_lookup` | Finds a local business by name, website or phone number and returns its address, phone, website and category. |
+| **Nearby businesses of the same kind** `local_competitors` | Lists businesses of the same category near a place, nearest first, for example dentists around an address. |
+| **Google Business Profile audit** `gbp_audit` | Checks a Google Business Profile (formerly Google My Business) and shows how to improve it: description, hours, contact details, claim status, posts, review replies and unanswered questions, with categories, photos, rating and review count compared to nearby competitors. |
+| **Google reviews analysis** `gbp_reviews` | Analyses the Google reviews of a business: star distribution, new reviews per month, how often and how fast the owner replies, what customers praise or complain about, and reviews of 3 stars or less from the last year without a reply. |
+| **Google Business Profile posts** `gbp_posts` | Shows the newest public posts on a business's Google Business Profile: text, date, link and image, and how recently and regularly it posts. |
+| **Name, address and phone check** `nap_check` | Checks whether a business's name, address and phone number are the same on its website, on Google and in open map data (NAP consistency). |
+| **Business directory listings check** `local_citations` | Checks in which online directories and open map datasets a business is listed, and finds missing, duplicate and closed entries (local citations). |
 
 ### Google Search Console (your own sites)
 
-Connect once at [seopop.io/account/google/connect](https://seopop.io/account/google/connect) with the Google account that owns the site. SEOPop asks only for read-only Search Console access.
+Connect once at [seopop.io/account/google/connect](https://seopop.io/account/google/connect) with the Google account that owns the site. SEOPop asks for read-only Search Console access and your Google email address.
 
 | Tool | What it returns |
 |---|---|
-| **Search Console sites** `gsc_sites` | The Search Console properties of the connected Google account, with permission level and unverified properties. |
-| **Search Console performance** `gsc_performance` | Clicks, impressions, CTR and average position by query, page, country, device or date (or combinations such as page and query), with the property's real totals. |
-| **Search Console URL inspection** `gsc_url_inspect` | Google's index status of one URL: indexed or not, coverage, last crawl, robots, canonical chosen by Google and rich results. |
-| **Search Console sitemaps** `gsc_sitemaps` | Submitted sitemaps with last download by Google, errors, warnings and URL counts. |
+| **Search Console properties** `gsc_sites` | Lists the sites (properties) in the user's connected Google Search Console account with the permission level, and those not verified yet. |
+| **Search Console clicks and queries** `gsc_performance` | Shows Google Search traffic from Search Console: clicks, impressions, CTR and average position of the user's own site, by query, page, country, device or date. |
+| **Search Console: is this page indexed?** `gsc_url_inspect` | Checks whether a page of the user's own site is indexed by Google and why not: coverage state, last crawl, robots and noindex state, the canonical Google chose and the rich results verdict. |
+| **Search Console sitemaps** `gsc_sitemaps` | Shows the sitemaps submitted to Google Search Console for the user's own site: when Google last read them, whether they are pending, errors, warnings and the number of submitted URLs. |
+
+### Fixes as pull requests
+
+These tools work only after you connect GitHub in SEOPop and choose the repositories it may use. You can remove the access at any time on GitHub or in the SEOPop panel.
+
+| Tool | What it does |
+|---|---|
+| **Your repositories** `github_repos` | Lists the repositories you gave access to. Reads only. |
+| **Search the code** `github_search` | Finds a text or a file in one of these repositories. Reads only. |
+| **Read a file** `github_read` | Reads one file. Files with secrets or build settings are not available. |
+| **Prepare a fix** `github_fix_preview` | Shows the exact changes as a diff. Writes nothing to GitHub; the draft is kept encrypted in your SEOPop account for up to 7 days. |
+| **Open the pull request** `github_fix_open` | **Writes to GitHub:** creates a new `seopop/` branch and opens a pull request with the changes you saw. Never merges. |
+| **Check fixes** `github_fixes` | Shows your fixes and whether their pull requests are open, merged or closed. |
+| **Undo a fix** `github_fix_undo` | **Writes to GitHub:** discards a draft, or closes the open pull request and deletes the branch SEOPop created for it. If the fix was already merged, it opens a second pull request that restores the files. |
 
 ## Ready-made prompts
 
@@ -204,7 +216,7 @@ SEOPop also publishes eleven prompt templates (MCP prompts). In Claude they appe
 | Audit a website | URL | Technical SEO audit with the most important fixes first |
 | Fix audit findings in my code | URL | In Claude Code: the audit findings fixed in your project, after you approve the plan |
 | Google Maps rank grid | Business, keyword, city | Geo-Grid ranks across the area and the competitors that win |
-| AI search visibility | Brand, domain (optional) | How often ChatGPT, Claude, Gemini and Perplexity mention and cite the brand |
+| AI search visibility | Your brand, your website | How often ChatGPT, Claude, Gemini and Perplexity mention and cite your brand |
 | Backlink review | Domain | Profile strength, spammy links, broken backlinks to recover |
 | Competitor keyword gap | Domain, competitors (optional), country (optional) | The ten best keywords competitors rank for and you don't |
 | Content brief | Keyword, country (optional) | Intent, outline, questions and subtopics from the ranking pages |
@@ -220,18 +232,20 @@ SEOPop also publishes eleven prompt templates (MCP prompts). In Claude they appe
 | Price per month | $0 for 7 days | $29 | $79 | $199 | $499 |
 | Pages per audit | 100 | 1,000 | 5,000 | 20,000 | 50,000 |
 | Audits per day | 3 | 20 | 60 | 300 | Unlimited |
-| Keyword, backlink and SERP lookups per month | 15 | 500 | 2,500 | 6,000 | 20,000 |
+| Data lookups per month (keywords, rankings, backlinks, local, reviews) | 15 | 500 | 2,500 | 6,000 | 20,000 |
 | Geo-Grids per month (largest grid) | 2 (5×5) | 30 (7×7) | 150 (9×9) | 250 (13×13) | 600 (15×15) |
-| AI visibility prompts per month | 3 | 50 | 250 | 600 | 2,000 |
+| Own brands in AI visibility | 1 | 1 | 5 | 30 | 100 |
+| AI visibility checks per month | 3 | 50 | 250 | 600 | 2,000 |
 | Business Profile audits per month | 2 | 30 | 150 | 750 | 3,000 |
 
-The free trial limits apply for the 7 days after sign-up; then a paid plan keeps the tools running, and saved results stay in your account. When a limit is reached, the tools answer with the plans link instead of an error. Yearly billing costs ten months' price. Current prices and limits: [seopop.io/pricing](https://seopop.io/pricing/).
+The free trial runs for 7 days after sign-up, once per person; then a paid plan keeps the tools running, and saved results stay in your account. When a limit is reached, the tools answer with the plans link instead of an error. Yearly billing costs ten months' price. Current prices and limits: [seopop.io/pricing](https://seopop.io/pricing/).
 
 ## Security and privacy
 
 - Sign-in uses OAuth 2.1 with PKCE; the assistant never sees your password. You can disconnect at any time in your client or in the SEOPop panel.
 - Search Console access is read-only (`webmasters.readonly`); the refresh token is stored encrypted and can be removed at any time in the SEOPop panel or in your Google account.
-- The other tools only read public web data and licensed SEO data. SEOPop does not scrape Google, Apple, Yandex or Yelp; search, keyword and backlink data come from licensed data providers, local business data from open datasets (Overture Maps, Foursquare OS Places, OpenStreetMap).
+- Search results, Google Maps results, reviews, keyword, backlink and AI answer data come from data providers. Local business data also comes from open datasets (Overture Maps, Foursquare OS Places, OpenStreetMap).
+- GitHub access covers only the repositories you choose and can be removed at any time on GitHub or in the SEOPop panel.
 - Text from web pages, reviews and search results is passed to the assistant as data, marked as untrusted.
 - Privacy policy: [seopop.io/privacy](https://seopop.io/privacy/) · Terms: [seopop.io/terms](https://seopop.io/terms/)
 
@@ -247,10 +261,14 @@ Yes. Sign-in happens once when you connect, and the 7-day free trial needs no cr
 Keyword, SERP, ranking and backlink tools work for most countries and languages Google serves. Local tools work worldwide; give a place as "City, Country" or coordinates.
 
 **Can the assistant change my website or Business Profile?**
-No. No SEOPop tool changes a website or a Business Profile. A few tools save results (audits, Geo-Grid runs, rank tracking projects) in your own SEOPop account.
+Not directly. If you connect GitHub, it can open a pull request with a fix in your website's repository after you agree to the changes; your site changes only when you merge it. No tool changes a Business Profile or a Google account. Most results are saved in your own SEOPop account.
 
 **Who makes SEOPop?**
 SEOPop is built by [Opus Growth](https://opus-growth.com). Questions and bug reports: [info@seopop.io](mailto:info@seopop.io) or a GitHub issue in this repository.
+
+## Listed in
+
+[Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.seopop) as `io.github.seopop/seo-pop`, and [Glama](https://glama.ai/mcp/connectors/io.github.seopop/seo-pop).
 
 ## License
 
