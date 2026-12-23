@@ -54,6 +54,7 @@ The SEOPop web panel keeps your audit history, re-audits your verified sites eve
 ## What you can ask
 
 - *"Run a technical SEO audit of example.com and list the five most important fixes."*
+- *"Fix what SEOPop found on example.com in this project. Show me the changes before you edit."* (Claude Code)
 - *"Find keyword ideas for 'running shoes' in Germany with volume and difficulty."*
 - *"Which keywords do my three competitors rank for that I don't?"*
 - *"Show the backlink profile of example.com and flag spammy links."*
@@ -112,6 +113,7 @@ No tool changes a website, a Google account or a Business Profile. `audit_site`,
 |---|---|
 | **Audit a website** `audit_site` | Run a full technical SEO audit of a website (crawl, indexing, content, links, schema, security, Core Web Vitals). |
 | **Audit summary** `get_audit` | Get the summary and top findings of an audit by its id. |
+| **Fix recipes** `get_fixes` | What to change for each finding: the page, the current value, the new value and example code for Next.js, React, HTML, PHP or WordPress. |
 | **Audit findings** `get_findings` | List all findings of an audit, optionally for one category (indexing, content, links, speed, mobile, schema, security, international, social, local). |
 | **Audited page details** `get_page` | Get what the crawler saw on one page of an audited site: status, title, description, canonical, robots, headings, word count, schema types, links, load time. |
 
@@ -195,11 +197,12 @@ Connect once at [seopop.io/account/google/connect](https://seopop.io/account/goo
 
 ## Ready-made prompts
 
-SEOPop also publishes ten prompt templates (MCP prompts). In Claude they appear in the **+** menu under SEOPop; each asks for a few values, such as a URL or a keyword, and runs the right tools.
+SEOPop also publishes eleven prompt templates (MCP prompts). In Claude they appear in the **+** menu under SEOPop; each asks for a few values, such as a URL or a keyword, and runs the right tools.
 
 | Prompt | Asks for | What you get |
 |---|---|---|
 | Audit a website | URL | Technical SEO audit with the most important fixes first |
+| Fix audit findings in my code | URL | In Claude Code: the audit findings fixed in your project, after you approve the plan |
 | Google Maps rank grid | Business, keyword, city | Geo-Grid ranks across the area and the competitors that win |
 | AI search visibility | Brand, domain (optional) | How often ChatGPT, Claude, Gemini and Perplexity mention and cite the brand |
 | Backlink review | Domain | Profile strength, spammy links, broken backlinks to recover |

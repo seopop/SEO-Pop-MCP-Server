@@ -1,11 +1,11 @@
 ---
 name: seo-pop
-description: "Use when the user asks about a website's SEO or AI search presence: site audits, keywords, backlinks, competitors, Google rankings, content briefs, brand mentions in ChatGPT, Gemini, Perplexity and Google AI Overviews, Google Business Profile, Google Maps rank grids (Geo-Grid) or their own Google Search Console data. Explains which SEOPop tool answers which question, how to chain them and how to read the results."
+description: "Use when the user asks about a website's SEO or AI search presence: site audits, keywords, backlinks, competitors, Google rankings, content briefs, brand mentions in ChatGPT, Gemini, Perplexity and Google AI Overviews, Google Business Profile, Google Maps rank grids (Geo-Grid) or their own Google Search Console data, or wants to fix what an audit found in the code of their website. Explains which SEOPop tool answers which question, how to chain them and how to read the results."
 ---
 
 # SEOPop
 
-SEOPop gives you 45 SEO tools. `audit_site`, `geo_grid` and `gbp_audit` save their result in the user's SEOPop account,
+SEOPop gives you 46 SEO tools. `audit_site`, `geo_grid` and `gbp_audit` save their result in the user's SEOPop account,
 and the rest only read data. Rank tracking projects are created and changed in the SEOPop panel (https://seopop.io/app/#/rank); `rank_projects` and `rank_project` read them. None of them changes a website, a Google account, a Business
 Profile or Search Console. In clients that show SEOPop's results view, score cards, tables, charts and the Geo-Grid map appear
 under the tool call: explain what the numbers mean and what to do next instead of repeating them.
@@ -15,6 +15,7 @@ under the tool call: explain what the numbers mean and what to do next instead o
 | The user wants to know | Start with | Then |
 |---|---|---|
 | What is wrong with my site | `audit_site` | `get_findings` for one category, `get_page` for one URL |
+| How to fix what the audit found, in my code | `get_fixes` | your own file tools, then `audit_site` again after publishing |
 | How a domain performs in Google | `domain_overview` | `ranked_keywords`, `top_pages`, `competitors` |
 | My own clicks, impressions and queries | `gsc_performance` | `gsc_url_inspect` for one page, `gsc_sitemaps` |
 | Whether a page is indexed | `gsc_url_inspect` | `get_page` from an audit for on-page details |
@@ -41,6 +42,21 @@ under the tool call: explain what the numbers mean and what to do next instead o
   A business name with a place works too; when several businesses match, `business_lookup` helps find the right one.
 - **Audits.** `audit_site` crawls the site, which takes about a minute for small sites and up to four for large
   ones. If it returns before the crawl is done (status `queued` or `running`), call `get_audit` with the same `scan_id` a little later.
+
+## Fixing findings in the website's code
+
+When the user asks to fix what the audit found and the website's project is open (Claude Code, Cowork with a folder):
+
+1. Call `get_fixes` with the `scan_id` or the site's address. If there is no audit yet, run `audit_site` first. Read the project's
+   package.json or files and pass `framework` (`nextjs-app`, `nextjs-pages`, `react`, `html`, `php`, `wordpress`) when you can see it.
+2. Find the file behind each page. File names in the answer are guesses from the URL; one layout or template often fixes many pages.
+3. Follow `new_from`: `exact` can be used as it is, `draft` is worth improving, `write` has no value yet (follow `value_rule`, using only facts
+   on the page), `decide` needs the owner's answer, `remove` deletes the current value, `work` needs investigation.
+4. Show the plan (file, current value, new value) and wait for the user's agreement. Change nothing that is not listed.
+5. Build the project and run the `verify` commands against the local server. Leave publishing to the user, then audit again.
+
+For all the places of one finding, call `get_fixes` with its `finding_id`, and with `offset` while the answer has `next_offset`.
+If the open project is not the audited website, say so instead of editing it.
 
 ## Google Search Console
 

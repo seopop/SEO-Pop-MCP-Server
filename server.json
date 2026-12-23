@@ -3,7 +3,7 @@
   "name": "io.github.seopop/seo-pop",
   "title": "SEOPop: SEO Audit, Rank Tracking & AI Visibility",
   "description": "SEO tools: site audits, keyword research, rank tracking, backlinks, local SEO, AI visibility.",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "websiteUrl": "https://seopop.io/mcp/",
   "repository": {
     "url": "https://github.com/seopop/SEO-Pop-MCP-Server",
